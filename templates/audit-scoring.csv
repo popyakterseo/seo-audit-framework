@@ -1,0 +1,5 @@
+ID,Area,Issue,Page or URL,Impact (1-5),Effort (1-5),Priority,Recommended fix,Owner,Status
+1,Technical,Example: 42 internal links point to 404 pages,Sitewide,4,2,16,Update links or add 301 redirects,Developer,To do
+2,On-page,Example: Service pages missing location in title tags,/services/*,4,1,20,Rewrite titles as Service + City,SEO,To do
+3,Local,Example: GBP primary category too broad,Google Business Profile,5,1,25,Change category to the most specific match,SEO,To do
+4,CRO,Example: No phone click tracking,Sitewide,3,2,12,Set up tel: click event in GA4,SEO,To do
